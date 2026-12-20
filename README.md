@@ -44,3 +44,8 @@ Settings → Pages → Branch `main` / carpeta `/ (root)`.
 ## Convivencia con otras PWA del mismo usuario
 Todas comparten el dominio `usuario.github.io`, por eso esta app usa nombres propios:
 caché `heas-dx-v2`, claves `heasDxRecientes` y `heasDxTema`, y su `manifest` con `id` propio.
+
+## © Derechos de autor
+
+© 2026 **Marcelo Oviedo Lazcano**. Todos los derechos reservados.
+Este código, su estructura y sus datos son obra del autor. **Prohibida su copia, modificación, distribución o presentación como obra propia sin autorización escrita.** Ver [LICENSE](LICENSE).
